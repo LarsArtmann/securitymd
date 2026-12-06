@@ -24,6 +24,9 @@ nix run .#docs-gate        # docs integrity: un-annotated archives + dangling do
 nix flake check            # includes docs-gate + format + the package build
 ```
 
+- Plain `buildflow` is the canonical gate (`--dry-run --verbose` first); never overlap two
+  full BuildFlow runs (SQLITE_BUSY on every checkpoint).
+
 ## Architecture
 
 ```
