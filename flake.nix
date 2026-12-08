@@ -53,7 +53,7 @@
               "-s -w"
               "-X main.version=${securitymdVersion}"
             ];
-            vendorHash = "sha256-P/Ee7pLB2RaGn77zGSEqA34rDnid6oX72TMiltS4CQA=";
+            vendorHash = "sha256-2AI38IJzUhWuBwa0DCjgemcQ4ikdQ4eIZBLsOkItTVw=";
 
             meta = {
               description = "Validate and generate SECURITY.md files";
