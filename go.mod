@@ -10,7 +10,7 @@ require (
 	github.com/larsartmann/go-finding/toolsdk v1.16.0
 	github.com/larsartmann/linter-autoconfigure-sdk v0.9.0
 	github.com/mattn/go-isatty v0.0.24
-	github.com/onsi/ginkgo/v2 v2.34.0
+	github.com/onsi/ginkgo/v2 v2.35.0
 	github.com/onsi/gomega v1.44.0
 	github.com/samber/lo v1.53.0
 )
